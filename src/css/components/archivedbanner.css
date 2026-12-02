@@ -1,0 +1,36 @@
+/***** Archived Banner Components *****/
+
+.c-archivedbanner--style1,
+.c-archivedbanner--style2,
+.c-archivedbanner--style3 {
+  --left-padding: '';
+  --bg-color: '';
+  --bg-light-linen: oklch(from linen calc(l - 0.02) calc(c - 0.01) h);
+  --bg-dark-gold: oklch(from gold l c calc(h - 5));
+
+  margin-block: 1rem;
+  padding: 1rem;
+  padding-inline-start: var(--left-padding);
+  background: var(--bg-color) url('data-url:npm:fa-sharp-regular/universal-access.svg') top 1rem left 2rem / 2rem no-repeat;
+
+  h2, h3, h4, h5, h6 {
+    margin-block-start: unset;
+    color: black;
+    font-size: 1.2rem;
+  }
+}
+
+.c-archivedbanner--style1 {
+  --left-padding: 5rem;
+  --bg-color: var(--bg-light-linen);
+}
+
+.c-archivedbanner--style2 {
+  --left-padding: 5rem;
+  --bg-color: var(--bg-dark-gold);
+}
+
+.c-archivedbanner--style3 {
+  --left-padding: 5rem;
+  --bg-color: var(--bg-light-linen);
+}
